@@ -1,0 +1,319 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+html,body{
+    overflow-x: hidden;
+    scroll-behavior: smooth;
+}
+a{
+    display:inline-block;
+    text-decoration:none;
+}
+ul{
+    list-style: none;;
+}
+.container{
+    max-width:1490px;
+    margin: 0 auto;
+    padding: 0 15px;
+    width:100%;
+}
+.row{
+    display:flex;
+    flex-wrap:wrap;
+    margin: 0 -15px;
+}
+.col-3{
+    width: calc(8.33% * 3);
+     padding: 0 15px;
+}
+.col-5{
+    width: calc(8.33% * 5);
+     padding: 0 15px;
+}
+header{
+    padding:26px 0;
+    position:absolute;
+    top:0;
+    left:0;
+    right:0;
+}
+nav, .navbar-collapsed ,.navbar-collapsed > ul,.nav-btn{
+    display:flex;
+    align-items:center;
+}
+.navbar-collapsed{
+    flex-grow:1;
+}
+.navbar-collapsed > ul{
+    margin: 0 auto;
+}
+.nav-items{
+    margin-right:56px;
+}
+.brand-name{
+    font-size:40px;
+    font-weight:500;
+    color:#FFFFFF;
+    text-transform: uppercase;
+}
+.nav-links{
+    font-size:16px;
+    font-weight:400;
+    color:#FFFFFF;
+}
+.nav-links:hover{
+    color:#0D0D0D;
+}
+.search-btn,.user-btn{
+    display:flex;
+    justify-content: center;
+    align-items: center;
+}
+.search-btn{
+    margin-right:22px;
+}
+.user-btn{
+    margin-right:44px;
+}
+.cart-btn{
+    display:flex;
+    justify-content: center;
+    align-items:center;
+    color:#FFFFFF;
+}
+.menu{
+    display:none;
+}
+/*Banner Section*/
+.banner-sec{
+    background: url("./image/banner-image.png");
+    min-height:100vh;
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+.banner-sec{
+    position:relative;
+    z-index:-2;
+}
+.banner-content-box{
+    position: absolute;
+    top:293px;
+    left: 407px;
+    max-width: 793px;
+    height:371px;
+    border-radius: 20px;
+    background: #FFFFFF;
+}
+.banner-content{
+    padding:76px 60px;
+}
+.banner-content-heading{
+    font-size:68px;
+    font-weight:500;
+    color:#0D0D0D;
+    text-transform: capitalize;
+    text-align: center;
+    margin-bottom:35px;
+}
+.banner-paragraph{
+    font-size:16px;
+    font-weight:400;
+    color:#5E5E5E;
+    margin-bottom:35px;
+    text-align:center;
+}
+.banner-btn{
+    padding:0 231px;
+}
+.explore-btn{
+    padding:29px 39px;
+    border-radius:60px;
+    background:#95A986;
+    color:#0D0D0D;
+}
+/*Advantage We Offer Section*/
+.advantage-sec{
+    padding:120px 0;
+}
+.choose{
+    text-align:center;
+    margin-bottom:15px;
+    color:#5E5E5E;
+}
+h2{
+    text-align:center;
+    margin-bottom:92px;
+    text-transform: uppercase;
+}
+.advantage-card{
+    max-width:230px;
+}
+.card-image{
+    padding: 0 29px;
+    margin-bottom:32px;
+}
+.card-content{
+    max-width:230px;
+    height:68px;
+}
+.card-heading{
+    text-align:center;
+    font-size:24px;
+    font-weight: bold;
+    color:#2C2C2C;
+    margin-bottom:10px;
+}
+.card-content > p{
+    text-align:center;
+    color:#707070;
+}
+*Our Mission Section*/
+.our-mission-sec{
+    padding:120px 0;
+}
+.our-mission-sec .row{
+    align-items:center;
+}
+.mission_left_content{
+    width:738px;
+    margin: 0 auto;
+}
+main > img{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+}
+h2{
+    font-size:45px;
+    font-weight:400;
+    line-height:1.11;
+    color:#0D0D0D;
+    text-transform:uppercase;
+}
+.main{
+    position:relative;
+}
+.sub{
+    position:absolute;
+    bottom:-53px;
+    right:-30px;
+}
+.mission_right_content{
+    max-width:580px;
+    padding-left:277px;
+}
+.mission_right_content h2{
+    position:relative;
+    max-width:536px;
+}
+.mission_right_content p{
+    margin: 50px 0 25px 0;
+    color:#5E5E5E;
+}
+
+@media screen and (max-width:1200px){
+    .navbar-collapsed{
+        display:none;
+    }
+    .menu{
+        display:block;
+        margin-left:auto;
+    }
+    .banner-content-box {
+    position: absolute;
+    top: 100px;
+    left: 132px;
+    }
+    .col-5{
+        width:50%;
+    }
+}
+@media screen and (max-width:992px){
+    .banner-content-box {
+        position: absolute;
+        top: 100px;
+        left: 134px;
+        width: 500px;
+    }
+    .banner-content {
+    padding: 50px 30px;
+}
+.banner-btn {
+    padding: 0 149px;
+}
+.banner-paragraph{
+    margin-bottom:10px;
+}
+.explore-btn{
+    padding:10px 20px;
+}
+.col-5{
+    width:100%;
+}
+}
+    
+@media screen and (max-width:768px){
+    .col-3{
+        width:50%;
+    }
+    .advantage-card{
+        margin: 0 auto;
+        margin-bottom:30px;
+    }
+}
+@media screen and (max-width:576px){
+    .banner-content-box{
+        top:110px;
+        left:8px;
+        width:400px;
+    }
+        .banner-content {
+        padding: 15px 20px;
+    }
+    .banner-content-heading {
+    font-size: 47px;
+    }
+    .banner-paragraph{
+        margin-bottom:20px;
+    }
+        .banner-btn {
+        padding: 0px 125px;
+    }
+    .col-3{
+        width:100%;
+    }
+    .card-image {
+    padding: 0px 47px;
+    }
+    .mission_right_content{
+        padding-left:0;
+    }
+
+}
+@media screen and (max-width:425px){
+    .banner-content-box {
+        top: 110px;
+        left: 36px;
+        width: 300px;
+    }
+    .banner-btn {
+        padding: 0px 75px;
+    }
+    
+}
+@media screen and (max-width:375px){
+    .banner-content-box {
+        top: 148px;
+        left: 13px;
+        width: 300px;
+    }
+}
+@media screen and (max-width:456px){
+    .brand-name {
+    font-size: 28px;
+}
+}
